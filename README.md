@@ -38,5 +38,5 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:wcadaydayup@gmail.com)
 
 ### 📮 微信公众号
+<img width="301" height="112" alt="扫码_搜索联合传播样式-标准色版" src="https://github.com/user-attachments/assets/1a9e33dc-09c9-4da4-bd33-ea87a1c52eb8" />
 
-**架构师长安**
