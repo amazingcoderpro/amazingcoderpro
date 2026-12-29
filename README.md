@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm 架构师长安</h1>
 <h3 align="center">Amazing Coder · Back-end Developer · Xi'an, China</h3>
-<p align="center">十余年软件开发经验 · 系统架构设计师（软考高级）<br/>写后端怎么设计、故障怎么查、AI 怎么用进研发。</p>
+<p align="center">鹅厂技术老兵，专注后端架构、软件工程与 AI 实践</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=amazingcoderpro&label=Profile%20views&color=3399FF&style=flat" alt="Profile views" />
