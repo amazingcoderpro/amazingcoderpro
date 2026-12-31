@@ -10,12 +10,12 @@
 ### 👀 最近更新
 
 <!-- RECENT_REPOS:START -->
+- **[dsh-wxmp-publisher](https://github.com/amazingcoderpro/dsh-wxmp-publisher)** · `JavaScript` · 2026-12-31<br><sub>WeChat Official Account publishing plugin for DeepSeek Harness (DSH): secure 404w API-key settings, 28 on-demand MCP tools, and a publishing skill.</sub>
 - **[techdesign-write](https://github.com/amazingcoderpro/techdesign-write)** · `Python` · 2026-12-28<br><sub>Turn a PRD into an implementation-level technical design doc with a fixed 12-chapter skeleton and machine-checked quality gates.</sub>
 - **[spec-to-code](https://github.com/amazingcoderpro/spec-to-code)** · `Python` · 2026-12-28<br><sub>AIT spec-driven development skill — PRD → FSD → TDD → code generation with chunk-level versioning CLI (Python).</sub>
 - **[skill-standardizer](https://github.com/amazingcoderpro/skill-standardizer)** · `Python` · 2026-12-28<br><sub>Meta-skill for building and standardizing Agent Skills: SKILL.md frontmatter spec, directory conventions, sensitive-info scanner, validator, scaffold and installer scripts.</sub>
 - **[keycloak-admin](https://github.com/amazingcoderpro/keycloak-admin)** · `Shell` · 2026-12-28<br><sub>Keycloak user administration skill for Claude Code / Agent Skills — lookup, roles, logout, enable/disable, delete, custom-attribute reverse lookup, and rate-limit-safe batch queries via standard Keycloak Admin API. 基于标准 Keycloak Admin API 的用户管理技能</sub>
 - **[sdd-agent](https://github.com/amazingcoderpro/sdd-agent)** · `Python` · 2026-12-28<br><sub>A coding agent small enough to read in one sitting — 1,400 lines, 2 deps, no framework. Artifact-driven stages, a human approval gate the agent can't open itself, and a filesystem sandbox that holds up to symlink and TOCTOU attacks.</sub>
-- **[Gopher](https://github.com/amazingcoderpro/Gopher)** · 2025-09-02<br><sub>Learn how to become a more professional Gopher.</sub>
 <!-- RECENT_REPOS:END -->
 
 ### 🧰 技术栈
